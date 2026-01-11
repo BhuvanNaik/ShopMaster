@@ -1,0 +1,11 @@
+# Ignore WordPress core files that can be regenerated
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-config.php   # optional: push a sample config instead
+*.log
+*.sql
+
+# System files
+.DS_Store
+Thumbs.db
